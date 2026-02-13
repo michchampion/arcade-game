@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Blaster - Arcade Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="arcade-cabinet">
+        <div id="marquee">SPACE BLASTER</div>
+        <div id="screen-bezel">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+        </div>
+        <div id="hud">
+            <div class="hud-item">
+                <span class="hud-label">SCORE</span>
+                <span id="scoreDisplay" class="hud-value">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">HI-SCORE</span>
+                <span id="hiScoreDisplay" class="hud-value">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">LIVES</span>
+                <span id="livesDisplay" class="hud-value">3</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">WAVE</span>
+                <span id="waveDisplay" class="hud-value">1</span>
+            </div>
+        </div>
+        <div id="controls-info">
+            <span>[A / &larr;] MOVE LEFT</span>
+            <span>[D / &rarr;] MOVE RIGHT</span>
+            <span>[SPACE] FIRE</span>
+            <span>[ENTER] START</span>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
